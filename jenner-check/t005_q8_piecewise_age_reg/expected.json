@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-29T09:28:57.841497Z",
+  "_captured_run_id": "r_4e3023ee261b4c458b02d955d59d152c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set PJT805.DEMOG_BS805_F22 has 60 observations and 5 variables.",
+    "NOTE: The data set PJT805.NEURO_BS805_F22 has 60 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
