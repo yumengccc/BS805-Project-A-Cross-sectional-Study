@@ -1,0 +1,164 @@
+ < Q12: LASSO with AIC selection criterion - Using CLASS statement > 1
+                                 09:28 Sunday, November 29, 2026
+
+                       The GLMSELECT Procedure
+
+
+                                               Model Information                                               
+
+Data Set                   WORK.QUESTION11                                                                     
+Dependent Variable         MMSE Mini-Mental State Examination (a measure of cognitive function with range 0-30)
+Selection Method           LASSO                                                                               
+Stop Criterion             None                                                                                
+Choose Criterion           AIC                                                                                 
+Effect Hierarchy Enforced  None                                                                                
+
+                Number of Observations Read        54
+                Number of Observations Used        54
+
+                       Class Level Information   
+
+                     Class       Levels  Values  
+                     --------  --------  --------
+                     MALE             2  0 1     
+                     EDUCG            4  1 2 3 4 
+                     AGEGRP           4  1 2 3 4 
+
+                              Dimensions               
+
+               Number of Effects                      6
+               Number of Effects after Splits        13
+               Number of Parameters                  13
+
+                       LASSO Selection Summary                        
+
+    Step  Effect Entered  Effect Removed  Number Effects In        AIC
+--------  --------------  --------------  -----------------  ---------
+       0  Intercept                                       1   142.3150
+       1  EDUCG_1                                         2   144.1882
+       2  LHCY                                            3   141.7140
+       3  EDUCG_4                                         4   138.4876
+       4  AGEGRP_2                                        5  136.4007*
+       5  AGEGRP_3                                        6   137.7710
+       6  AGEGRP_1                                        7   138.7896
+       7  PKYRS                                           8   140.7716
+       8  MALE_0                                          9   139.5649
+       9  EDUCG_3                                        10   141.5648
+
+                     * Optimal Value of Criterion
+
+                           Selected Model                      
+
+      The selected model, based on AIC, is the model at Step 4.
+      Effects: Intercept LHCY EDUCG_1 EDUCG_4 AGEGRP_2         
+
+
+ < Q12: LASSO with AIC selection criterion - Using CLASS statement > 2
+                                 09:28 Sunday, November 29, 2026
+
+                       The GLMSELECT Procedure
+
+                         Analysis of Variance                      
+
+   Source                 DF  Sum of Squares  Mean Square   F Value
+   ---------------  --------  --------------  -----------  --------
+   Model                   4        58.45355     14.61339      3.60
+   Error                  49       198.87978      4.05877          
+   Corrected Total        53       257.33333                       
+
+                      Root MSE          2.01464
+                      Dependent Mean   24.44444
+                      R-Square           0.2272
+                      Adj R-Sq           0.1641
+                      AIC             136.40069
+                      AICC            138.18792
+                      SBC              90.34561
+
+                         Parameter Estimates      
+
+                    Parameter        DF   Estimate
+                    ---------  --------  ---------
+                    Intercept         1  28.659535
+                    LHCY              1  -1.759866
+                    EDUCG_1           1  -0.776533
+                    EDUCG_4           1   0.708402
+                    AGEGRP_2          1   0.383535
+
+
+
+ < Q12: LASSO with AIC selection criterion - Using dummy variables > 3
+                                 09:28 Sunday, November 29, 2026
+
+                       The GLMSELECT Procedure
+
+
+                                               Model Information                                               
+
+Data Set                   WORK.QUESTION11                                                                     
+Dependent Variable         MMSE Mini-Mental State Examination (a measure of cognitive function with range 0-30)
+Selection Method           LASSO                                                                               
+Stop Criterion             None                                                                                
+Choose Criterion           AIC                                                                                 
+Effect Hierarchy Enforced  None                                                                                
+
+                Number of Observations Read        54
+                Number of Observations Used        54
+
+                              Dimensions          
+
+                    Number of Effects           10
+                    Number of Parameters        10
+
+                       LASSO Selection Summary                        
+
+    Step  Effect Entered  Effect Removed  Number Effects In        AIC
+--------  --------------  --------------  -----------------  ---------
+       0  Intercept                                       1   142.3150
+       1  EDUCG_1                                         2   144.1882
+       2  LHCY                                            3  138.5862*
+       3  AGEGRP_2                                        4   138.9139
+       4  AGEGRP_3                                        5   139.6550
+       5  AGEGRP_1                                        6   139.6891
+       6  PKYRS                                           7   141.6247
+       7  MALE                                            8   143.0264
+       8  EDUCG_2                                         9   142.3816
+       9  EDUCG_3                                        10   141.5648
+
+                     * Optimal Value of Criterion
+
+                           Selected Model                      
+
+      The selected model, based on AIC, is the model at Step 2.
+      Effects: Intercept LHCY EDUCG_1                          
+
+                         Analysis of Variance                      
+
+   Source                 DF  Sum of Squares  Mean Square   F Value
+   ---------------  --------  --------------  -----------  --------
+   Model                   2        34.31674     17.15837      3.92
+   Error                  51       223.01659      4.37287          
+   Corrected Total        53       257.33333                       
+
+                      Root MSE          2.09114
+                      Dependent Mean   24.44444
+
+ < Q12: LASSO with AIC selection criterion - Using dummy variables > 4
+                                 09:28 Sunday, November 29, 2026
+
+                       The GLMSELECT Procedure
+
+                      R-Square           0.1334
+                      Adj R-Sq           0.0994
+                      AIC             138.58616
+                      AICC            139.40248
+                      SBC              88.55311
+
+                         Parameter Estimates      
+
+                    Parameter        DF   Estimate
+                    ---------  --------  ---------
+                    Intercept         1  27.288430
+                    LHCY              1  -1.108016
+                    EDUCG_1           1  -0.667574
+
+

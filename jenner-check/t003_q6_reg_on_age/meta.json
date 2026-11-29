@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_q6_reg_on_age",
+  "source_file": "805final.sas",
+  "source_blob_sha": "69bfd6eba76d01d09c14f161d04de92a3e377b22",
+  "source_commit": "de258ad7786399e8b8762d34879d98ad5eec0561",
+  "notes": "Q6: the %reg macro, LHCY and MMSE regressed on age. The study libname path is replaced by a local one and a 60-row mock stand-in for the three input datasets is created in autoexec.sas; the analysis statements are unchanged."
+}

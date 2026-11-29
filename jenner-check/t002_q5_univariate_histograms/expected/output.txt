@@ -1,0 +1,513 @@
+    < Q5: vertical bar charts & descriptive statistics for PKYRS >   1
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+         Variable:  PKYRS  (pack years of cigarette smoking)
+
+                               Moments
+
+   N                          54    Sum Weights                 54
+   Mean               15.6481481    Sum Observations           845
+   Std Deviation      15.1796256    Variance            230.421034
+   Skewness           0.91676565    Kurtosis            -0.2811586
+   Uncorrected SS          25435    Corrected SS        12212.3148
+   Coeff Variation    97.0058916    Std Error Mean       2.0656854
+
+
+                      Basic Statistical Measures
+ 
+            Location                    Variability
+
+        Mean     15.64815     Std Deviation           15.17963
+        Median   12.00000     Variance               230.42103
+        Mode      5.00000     Range                   48.00000
+                              Interquartile Range     15.00000
+
+
+                      Tests for Location: Mu0=0
+ 
+           Test           -Statistic-    -----p Value------
+
+           Student's t    t  7.575281    Pr > |t|    <.0001
+           Sign           M      21.5    Pr >= |M|   <.0001
+           Signed Rank    S       473    Pr >= |S|   <.0001
+
+                       Quantiles (Definition 5)
+
+                       Level       Quantile
+                       ----------  --------
+                       100% Max          48
+                       99%               48
+                       95%               48
+                       90%               35
+                       75% Q3            20
+                       50% Median        12
+                       25% Q1             5
+                       10%                0
+                       5%                 0
+                       1%                 0
+                       0% Min             0
+
+
+    < Q5: vertical bar charts & descriptive statistics for PKYRS >   2
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+
+                         Extreme Observations         
+
+                      Lowest             Highest
+                   Value       Obs     Value       Obs
+                --------  --------  --------  --------
+                       0        40        48        31
+                       0        37        48        33
+                       0        30        48        51
+                       0        28        48        52
+                       0        27        48        54
+
+
+
+
+      Fitted Normal Distribution for PKYRS (pack years of cigarette smoking)
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        15.64815
+Std Dev     Sigma     15.17963
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.20607462   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.45689663   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.83160933   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000    -19.66494
+     5.0      0.00000     -9.32011
+    10.0      0.00000     -3.80532
+    25.0      5.00000      5.40965
+    50.0     12.00000     15.64815
+    75.0     20.00000     25.88665
+    90.0     35.00000     35.10162
+    95.0     48.00000     40.61641
+    99.0     48.00000     50.96124
+
+
+     < Q5: vertical bar charts & descriptive statistics for HCY >    3
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+         Variable:  HCY  (plasma homocysteine level (μmol/L))
+
+                               Moments
+
+   N                          54    Sum Weights                 54
+   Mean               11.4925926    Sum Observations         620.6
+   Std Deviation      2.76090304    Variance             7.6225856
+   Skewness           -0.1320474    Kurtosis            -0.5975729
+   Uncorrected SS         7536.3    Corrected SS        403.997037
+   Coeff Variation    24.0233265    Std Error Mean      0.37571132
+
+
+                      Basic Statistical Measures
+ 
+            Location                    Variability
+
+        Mean     11.49259     Std Deviation            2.76090
+        Median   11.80000     Variance                 7.62259
+        Mode      9.70000     Range                   11.90000
+                              Interquartile Range      3.90000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 3.
+
+
+                      Tests for Location: Mu0=0
+ 
+           Test           -Statistic-    -----p Value------
+
+           Student's t    t  30.58889    Pr > |t|    <.0001
+           Sign           M        27    Pr >= |M|   <.0001
+           Signed Rank    S     742.5    Pr >= |S|   <.0001
+
+                       Quantiles (Definition 5)
+
+                       Level       Quantile
+                       ----------  --------
+                       100% Max        17.4
+                       99%             17.4
+                       95%             15.7
+                       90%             15.1
+                       75% Q3          13.6
+                       50% Median      11.8
+                       25% Q1           9.7
+                       10%              7.9
+                       5%               6.4
+                       1%               5.5
+                       0% Min           5.5
+
+
+     < Q5: vertical bar charts & descriptive statistics for HCY >    4
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+
+                         Extreme Observations         
+
+                      Lowest             Highest
+                   Value       Obs     Value       Obs
+                --------  --------  --------  --------
+                     5.5        44      15.3        27
+                     6.3         9      15.5        48
+                     6.4         5      15.7        21
+                     7.3        12      16.2        33
+                     7.6        42      17.4        36
+
+
+
+
+      Fitted Normal Distribution for HCY (plasma homocysteine level (μmol/L))
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        11.49259
+Std Dev     Sigma     2.760903
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.07646898   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03436511   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.21227425   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      5.50000      5.06977
+     5.0      6.40000      6.95131
+    10.0      7.90000      7.95435
+    25.0      9.70000      9.63039
+    50.0     11.80000     11.49259
+    75.0     13.60000     13.35479
+    90.0     15.10000     15.03083
+    95.0     15.70000     16.03387
+    99.0     17.40000     17.91541
+
+
+    < Q5: vertical bar charts & descriptive statistics for LHCY >    5
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+              Variable:  LHCY  (the natural log of HCY)
+
+                               Moments
+
+   N                          54    Sum Weights                 54
+   Mean               2.41053358    Sum Observations    130.168813
+   Std Deviation      0.25947828    Variance            0.06732898
+   Skewness           -0.6815022    Kurtosis            0.03748152
+   Uncorrected SS     317.344732    Corrected SS        3.56843569
+   Coeff Variation    10.7643501    Std Error Mean      0.03531052
+
+
+                      Basic Statistical Measures
+ 
+            Location                    Variability
+
+        Mean     2.410534     Std Deviation            0.25948
+        Median   2.468100     Variance                 0.06733
+        Mode     2.272126     Range                    1.15172
+                              Interquartile Range      0.33794
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 3.
+
+
+                      Tests for Location: Mu0=0
+ 
+           Test           -Statistic-    -----p Value------
+
+           Student's t    t  68.26672    Pr > |t|    <.0001
+           Sign           M        27    Pr >= |M|   <.0001
+           Signed Rank    S     742.5    Pr >= |S|   <.0001
+
+                       Quantiles (Definition 5)
+
+                       Level       Quantile
+                       ----------  --------
+                       100% Max     2.85647
+                       99%          2.85647
+                       95%          2.75366
+                       90%          2.71469
+                       75% Q3       2.61007
+                       50% Median   2.46810
+                       25% Q1       2.27213
+                       10%          2.06686
+                       5%           1.85630
+                       1%           1.70475
+                       0% Min       1.70475
+
+
+    < Q5: vertical bar charts & descriptive statistics for LHCY >    6
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+
+                         Extreme Observations         
+
+                      Lowest             Highest
+                   Value       Obs     Value       Obs
+                --------  --------  --------  --------
+                 1.70475        44   2.72785        27
+                 1.84055         9   2.74084        48
+                 1.85630         5   2.75366        21
+                 1.98787        12   2.78501        33
+                 2.02815        42   2.85647        36
+
+
+
+
+      Fitted Normal Distribution for LHCY (the natural log of HCY)
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        2.410534
+Std Dev     Sigma     0.259478
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.10630423   Pr > D         0.130
+Cramer-von Mises    W-Sq    0.10224186   Pr > W-Sq      0.103
+Anderson-Darling    A-Sq    0.64188917   Pr > A-Sq      0.092
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      1.70475      1.80690
+     5.0      1.85630      1.98373
+    10.0      2.06686      2.07800
+    25.0      2.27213      2.23552
+    50.0      2.46810      2.41053
+    75.0      2.61007      2.58555
+    90.0      2.71469      2.74307
+    95.0      2.75366      2.83734
+    99.0      2.85647      3.01417
+
+
+   < Q5: vertical bar charts & descriptive statistics for FOLATE >   7
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+             Variable:  FOLATE  (plasma folate (nmol/mL))
+
+                               Moments
+
+   N                          54    Sum Weights                 54
+   Mean               19.3574074    Sum Observations        1045.3
+   Std Deviation      6.73833309    Variance            45.4051328
+   Skewness           -0.1291087    Kurtosis            -0.4301746
+   Uncorrected SS       22640.77    Corrected SS        2406.47204
+   Coeff Variation    34.8101011    Std Error Mean      0.91697099
+
+
+                      Basic Statistical Measures
+ 
+            Location                    Variability
+
+        Mean     19.35741     Std Deviation            6.73833
+        Median   19.65000     Variance                45.40513
+        Mode     27.40000     Range                   29.10000
+                              Interquartile Range      9.40000
+
+
+                      Tests for Location: Mu0=0
+ 
+           Test           -Statistic-    -----p Value------
+
+           Student's t    t  21.11016    Pr > |t|    <.0001
+           Sign           M        27    Pr >= |M|   <.0001
+           Signed Rank    S     742.5    Pr >= |S|   <.0001
+
+                       Quantiles (Definition 5)
+
+                       Level       Quantile
+                       ----------  --------
+                       100% Max       33.10
+                       99%            33.10
+                       95%            29.80
+                       90%            27.50
+                       75% Q3         24.10
+                       50% Median     19.65
+                       25% Q1         14.70
+                       10%            11.40
+                       5%              7.20
+                       1%              4.00
+                       0% Min          4.00
+
+
+   < Q5: vertical bar charts & descriptive statistics for FOLATE >   8
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+
+                         Extreme Observations         
+
+                      Lowest             Highest
+                   Value       Obs     Value       Obs
+                --------  --------  --------  --------
+                     4.0        40      27.6        16
+                     5.5        53      27.8        41
+                     7.2         9      29.8        54
+                     8.8        12      32.7         1
+                     9.8         2      33.1        38
+
+
+
+
+      Fitted Normal Distribution for FOLATE (plasma folate (nmol/mL))
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        19.35741
+Std Dev     Sigma     6.738333
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.05913004   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.03086534   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.21103995   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      4.00000      3.68170
+     5.0      7.20000      8.27384
+    10.0     11.40000     10.72189
+    25.0     14.70000     14.81247
+    50.0     19.65000     19.35741
+    75.0     24.10000     23.90234
+    90.0     27.50000     27.99293
+    95.0     29.80000     30.44098
+    99.0     33.10000     35.03311
+
+
+    < Q5: vertical bar charts & descriptive statistics for MMSE >    9
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+Variable:  MMSE  (Mini-Mental State Examination (a measure of cognitive function with range 0-30))
+
+                               Moments
+
+   N                          54    Sum Weights                 54
+   Mean               24.4444444    Sum Observations          1320
+   Std Deviation      2.20348495    Variance            4.85534591
+   Skewness           0.51672739    Kurtosis            0.43577088
+   Uncorrected SS          32524    Corrected SS        257.333333
+   Coeff Variation     9.0142566    Std Error Mean      0.29985632
+
+
+                      Basic Statistical Measures
+ 
+            Location                    Variability
+
+        Mean     24.44444     Std Deviation            2.20348
+        Median   24.00000     Variance                 4.85535
+        Mode     24.00000     Range                   10.00000
+                              Interquartile Range      3.00000
+
+
+                      Tests for Location: Mu0=0
+ 
+           Test           -Statistic-    -----p Value------
+
+           Student's t    t  81.52052    Pr > |t|    <.0001
+           Sign           M        27    Pr >= |M|   <.0001
+           Signed Rank    S     742.5    Pr >= |S|   <.0001
+
+                       Quantiles (Definition 5)
+
+                       Level       Quantile
+                       ----------  --------
+                       100% Max          30
+                       99%               30
+                       95%               29
+                       90%               27
+                       75% Q3            26
+                       50% Median        24
+                       25% Q1            23
+                       10%               22
+                       5%                21
+                       1%                20
+                       0% Min            20
+
+
+    < Q5: vertical bar charts & descriptive statistics for MMSE >   10
+                                 09:28 Sunday, November 29, 2026
+
+                       The UNIVARIATE Procedure
+
+                         Extreme Observations         
+
+                      Lowest             Highest
+                   Value       Obs     Value       Obs
+                --------  --------  --------  --------
+                      20        27        27        25
+                      21        40        29        24
+                      21        33        29        44
+                      21         1        30         5
+                      22        54        30        51
+
+
+
+
+      Fitted Normal Distribution for MMSE (Mini-Mental State Examination (a measure of cognitive function with range 0-30))
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        24.44444
+Std Dev     Sigma     2.203485
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.12269411   Pr > D         0.042
+Cramer-von Mises    W-Sq    0.13586221   Pr > W-Sq      0.037
+Anderson-Darling    A-Sq    0.84388731   Pr > A-Sq      0.028
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     20.00000     19.31837
+     5.0     21.00000     20.82003
+    10.0     22.00000     21.62056
+    25.0     23.00000     22.95822
+    50.0     24.00000     24.44444
+    75.0     26.00000     25.93067
+    90.0     27.00000     27.26832
+    95.0     29.00000     28.06885
+    99.0     30.00000     29.57052
+

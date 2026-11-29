@@ -1,0 +1,524 @@
+                        < Q3: T-test for AGE >                       1
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+                                       Variable:  age in years                                       
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method                N
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                                  54
+1                                                                                                   6
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             79.3519
+1                                                                                             75.5000
+Diff (1-2)                                                                    Pooled           3.8519
+Diff (1-2)                                                                    Satterthwaite    3.8519
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              6.4666
+1                                                                                              5.2440
+Diff (1-2)                                                                    Pooled           6.3705
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Err
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              0.8800
+1                                                                                              2.1409
+Diff (1-2)                                                                    Pooled           2.7414
+Diff (1-2)                                                                    Satterthwaite    2.3147
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Minimum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             65.0000
+1                                                                                             69.0000
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Maximum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             88.0000
+1                                                                                             81.0000
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             79.3519
+1                                                                                             75.5000
+Diff (1-2)                                                                    Pooled           3.8519
+Diff (1-2)                                                                    Satterthwaite    3.8519
+
+
+                        < Q3: T-test for AGE >                       2
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+
+                                                                                                95% CL Mean
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                             77.5868   81.1169
+1                                                                                             69.9967   81.0033
+Diff (1-2)                                                                    Pooled          -1.6357    9.3394
+Diff (1-2)                                                                    Satterthwaite   -1.6519    9.3556
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              6.4666
+1                                                                                              5.2440
+Diff (1-2)                                                                    Pooled           6.3705
+Diff (1-2)                                                                    Satterthwaite          
+
+                                                                                               95% CL Std Dev
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                              5.4360    7.9831
+1                                                                                              3.2734   12.8616
+Diff (1-2)                                                                    Pooled           5.3928    7.7844
+Diff (1-2)                                                                    Satterthwaite                    
+
+        Method         Variances        DF   t Value  Pr > |t|
+        -------------  ---------  --------  --------  --------
+        Pooled         Equal            58      1.41    0.1653
+        Satterthwaite  Unequal       6.814      1.66    0.1412
+
+                        Equality of Variances              
+
+           Method      Num DF    Den DF   F Value    Pr > F
+           --------  --------  --------  --------  --------
+           Folded F        53         5      1.52    0.6859
+
+
+                       < Q3: T-test for PKYRS >                      3
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+                             Variable:  pack years of cigarette smoking                              
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method                N
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                                  54
+1                                                                                                   6
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             15.6481
+1                                                                                             16.0000
+Diff (1-2)                                                                    Pooled          -0.3519
+Diff (1-2)                                                                    Satterthwaite   -0.3519
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             15.1796
+1                                                                                             10.4499
+Diff (1-2)                                                                    Pooled          14.8314
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Err
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              2.0657
+1                                                                                              4.2661
+Diff (1-2)                                                                    Pooled           6.3824
+Diff (1-2)                                                                    Satterthwaite    4.7399
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Minimum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                                   0
+1                                                                                              5.0000
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Maximum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             48.0000
+1                                                                                             35.0000
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             15.6481
+1                                                                                             16.0000
+Diff (1-2)                                                                    Pooled          -0.3519
+Diff (1-2)                                                                    Satterthwaite   -0.3519
+
+
+                       < Q3: T-test for PKYRS >                      4
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+
+                                                                                                95% CL Mean
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                             11.5049   19.7914
+1                                                                                              5.0335   26.9665
+Diff (1-2)                                                                    Pooled         -13.1277   12.4240
+Diff (1-2)                                                                    Satterthwaite  -11.3885   10.6848
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             15.1796
+1                                                                                             10.4499
+Diff (1-2)                                                                    Pooled          14.8314
+Diff (1-2)                                                                    Satterthwaite          
+
+                                                                                               95% CL Std Dev
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                             12.7604   18.7395
+1                                                                                              6.5229   25.6295
+Diff (1-2)                                                                    Pooled          12.5553   18.1233
+Diff (1-2)                                                                    Satterthwaite                    
+
+        Method         Variances        DF   t Value  Pr > |t|
+        -------------  ---------  --------  --------  --------
+        Pooled         Equal            58     -0.06    0.9562
+        Satterthwaite  Unequal      7.5801     -0.07    0.9427
+
+                        Equality of Variances              
+
+           Method      Num DF    Den DF   F Value    Pr > F
+           --------  --------  --------  --------  --------
+           Folded F        53         5      2.11    0.4119
+
+
+                       < Q3: T-test for MMSE >                       5
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+     Variable:  Mini-Mental State Examination (a measure of cognitive function with range 0-30)      
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method                N
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                                  54
+1                                                                                                   6
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             24.4444
+1                                                                                             25.8333
+Diff (1-2)                                                                    Pooled          -1.3889
+Diff (1-2)                                                                    Satterthwaite   -1.3889
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              2.2035
+1                                                                                              2.0412
+Diff (1-2)                                                                    Pooled           2.1900
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Err
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              0.2999
+1                                                                                              0.8333
+Diff (1-2)                                                                    Pooled           0.9424
+Diff (1-2)                                                                    Satterthwaite    0.8856
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Minimum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             20.0000
+1                                                                                             23.0000
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Maximum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             30.0000
+1                                                                                             29.0000
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                             24.4444
+1                                                                                             25.8333
+Diff (1-2)                                                                    Pooled          -1.3889
+Diff (1-2)                                                                    Satterthwaite   -1.3889
+
+
+                       < Q3: T-test for MMSE >                       6
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+
+                                                                                                95% CL Mean
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                             23.8430   25.0459
+1                                                                                             23.6912   27.9755
+Diff (1-2)                                                                    Pooled          -3.2753    0.4976
+Diff (1-2)                                                                    Satterthwaite   -3.5259    0.7482
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              2.2035
+1                                                                                              2.0412
+Diff (1-2)                                                                    Pooled           2.1900
+Diff (1-2)                                                                    Satterthwaite          
+
+                                                                                               95% CL Std Dev
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                              1.8523    2.7202
+1                                                                                              1.2742    5.0064
+Diff (1-2)                                                                    Pooled           1.8539    2.6760
+Diff (1-2)                                                                    Satterthwaite                    
+
+        Method         Variances        DF   t Value  Pr > |t|
+        -------------  ---------  --------  --------  --------
+        Pooled         Equal            58     -1.47    0.1460
+        Satterthwaite  Unequal      6.3685     -1.57    0.1650
+
+                        Equality of Variances              
+
+           Method      Num DF    Den DF   F Value    Pr > F
+           --------  --------  --------  --------  --------
+           Folded F        53         5      1.17    0.9694
+
+
+                       < Q3: T-test for LHCY >                       7
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+                                  Variable:  the natural log of HCY                                  
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method                N
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                                  54
+1                                                                                                   6
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              2.4105
+1                                                                                              2.5466
+Diff (1-2)                                                                    Pooled          -0.1361
+Diff (1-2)                                                                    Satterthwaite   -0.1361
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              0.2595
+1                                                                                              0.2335
+Diff (1-2)                                                                    Pooled           0.2573
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Err
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              0.0353
+1                                                                                              0.0953
+Diff (1-2)                                                                    Pooled           0.1107
+Diff (1-2)                                                                    Satterthwaite    0.1017
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Minimum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              1.7047
+1                                                                                              2.2407
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Maximum
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              2.8565
+1                                                                                              2.7912
+Diff (1-2)                                                                    Pooled                 
+Diff (1-2)                                                                    Satterthwaite          
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method             Mean
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              2.4105
+1                                                                                              2.5466
+Diff (1-2)                                                                    Pooled          -0.1361
+Diff (1-2)                                                                    Satterthwaite   -0.1361
+
+
+                       < Q3: T-test for LHCY >                       8
+                                 09:28 Sunday, November 29, 2026
+
+                         The TTEST Procedure
+
+                                                                                                95% CL Mean
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                              2.3397    2.4814
+1                                                                                              2.3015    2.7917
+Diff (1-2)                                                                    Pooled          -0.3578    0.0856
+Diff (1-2)                                                                    Satterthwaite   -0.3807    0.1085
+
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method          Std Dev
+----------------------------------------------------------------------------  -------------  --------
+0                                                                                              0.2595
+1                                                                                              0.2335
+Diff (1-2)                                                                    Pooled           0.2573
+Diff (1-2)                                                                    Satterthwaite          
+
+                                                                                               95% CL Std Dev
+1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS  Method            Lower     Upper
+----------------------------------------------------------------------------  -------------  --------  --------
+0                                                                                              0.2181    0.3203
+1                                                                                              0.1458    0.5728
+Diff (1-2)                                                                    Pooled           0.2179    0.3145
+Diff (1-2)                                                                    Satterthwaite                    
+
+        Method         Variances        DF   t Value  Pr > |t|
+        -------------  ---------  --------  --------  --------
+        Pooled         Equal            58     -1.23    0.2240
+        Satterthwaite  Unequal      6.4542     -1.34    0.2259
+
+                        Equality of Variances              
+
+           Method      Num DF    Den DF   F Value    Pr > F
+           --------  --------  --------  --------  --------
+           Folded F        53         5      1.23    0.9045
+
+
+                   < Q3: Chi-Square test for MALE >                  9
+                                 09:28 Sunday, November 29, 2026
+
+                          The FREQ Procedure
+
+                       Table of EXCLUDE by MALE
+
+EXCLUDE(1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS)
+          MALE(=1 if male, =0 if female)
+
+Frequency|
+Row Pct  |       0|       1|  Total
+---------+--------+--------+
+       0 |     29 |     25 |     54
+         |  53.70 |  46.30 |
+---------+--------+--------+
+       1 |      4 |      2 |      6
+         |  66.67 |  33.33 |
+---------+--------+--------+
+Total          33       27       60
+
+               Statistics for Table of EXCLUDE by MALE
+
+        Statistic                     DF       Value      Prob
+        ------------------------------------------------------
+        Chi-Square                     1      0.3666    0.5448
+        Likelihood Ratio Chi-Square    1      0.3752    0.5402
+        Continuity Adj. Chi-Square     1      0.0299    0.8627
+        Mantel-Haenszel Chi-Square     1      0.3605    0.5482
+        Phi Coefficient                      -0.0782
+        Contingency Coefficient               0.0779
+        Cramer's V                           -0.0782
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+        Fisher's Exact Test
+        ----------------------------------
+        Cell (1,1) Frequency (F)                           29
+        Left-sided Pr <= F                             0.4370
+        Right-sided Pr >= F                            0.8499
+
+        Table Probability (P)                          0.2869
+        Two-sided Pr <= P                              0.6812
+
+                           Sample Size = 60
+
+
+                  < Q3: Chi-Square test for HSDEG >                 10
+                                 09:28 Sunday, November 29, 2026
+
+                          The FREQ Procedure
+
+                      Table of EXCLUDE by HSDEG
+
+EXCLUDE(1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS)
+          HSDEG(1 for High school degree or higher; 0 for Less than high school degree)
+
+Frequency|
+Row Pct  |       0|       1|  Total
+---------+--------+--------+
+       0 |     32 |     22 |     54
+         |  59.26 |  40.74 |
+---------+--------+--------+
+       1 |      1 |      5 |      6
+         |  16.67 |  83.33 |
+---------+--------+--------+
+Total          33       27       60
+
+               Statistics for Table of EXCLUDE by HSDEG
+
+        Statistic                     DF       Value      Prob
+        ------------------------------------------------------
+        Chi-Square                     1      3.9581    0.0466
+        Likelihood Ratio Chi-Square    1      4.1726    0.0411
+        Continuity Adj. Chi-Square     1      2.4242    0.1195
+        Mantel-Haenszel Chi-Square     1      3.8921    0.0485
+        Phi Coefficient                       0.2568
+        Contingency Coefficient               0.2488
+        Cramer's V                            0.2568
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+        Fisher's Exact Test
+        ----------------------------------
+        Cell (1,1) Frequency (F)                           32
+        Left-sided Pr <= F                             0.9941
+        Right-sided Pr >= F                            0.0591
+
+        Table Probability (P)                          0.0532
+        Two-sided Pr <= P                              0.0812
+
+                           Sample Size = 60
+
+
+                 < Q3: Chi-Square test for HCYGE14 >                11
+                                 09:28 Sunday, November 29, 2026
+
+                          The FREQ Procedure
+
+                     Table of EXCLUDE by HCYGE14
+
+EXCLUDE(1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS)
+          HCYGE14(1 for those whose HCY is at least 14; 0 for those whose homocysteine is less than 14)
+
+Frequency|
+Row Pct  |       0|       1|  Total
+---------+--------+--------+
+       0 |     43 |     11 |     54
+         |  79.63 |  20.37 |
+---------+--------+--------+
+       1 |      3 |      3 |      6
+         |  50.00 |  50.00 |
+---------+--------+--------+
+Total          46       14       60
+
+              Statistics for Table of EXCLUDE by HCYGE14
+
+        Statistic                     DF       Value      Prob
+        ------------------------------------------------------
+        Chi-Square                     1      2.6501    0.1035
+        Likelihood Ratio Chi-Square    1      2.2816    0.1309
+        Continuity Adj. Chi-Square     1      1.2526    0.2631
+        Mantel-Haenszel Chi-Square     1      2.6059    0.1065
+        Phi Coefficient                       0.2102
+        Contingency Coefficient               0.2057
+        Cramer's V                            0.2102
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+        Fisher's Exact Test
+        ----------------------------------
+        Cell (1,1) Frequency (F)                           43
+        Left-sided Pr <= F                             0.9774
+        Right-sided Pr >= F                            0.1330
+
+        Table Probability (P)                          0.1104
+        Two-sided Pr <= P                              0.1330
+
+                           Sample Size = 60
+

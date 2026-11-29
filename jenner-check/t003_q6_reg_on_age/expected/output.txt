@@ -1,0 +1,63 @@
+           < Q6: LHCY (dependent) with AGE (independent) >           1
+                                 09:28 Sunday, November 29, 2026
+
+                          The REG Procedure
+                            Model: MODEL1                             
+           Dependent Variable: LHCY the natural log of HCY            
+
+                Number of Observations Read        54
+                Number of Observations Used        54
+
+                        Analysis of Variance                       
+
+                              Sum of     Mean
+  Source                 DF   Squares    Square   F Value    Pr > F
+  ---------------  --------  --------  --------  --------  --------
+  Model                   1   0.12562   0.12562      1.90    0.1743
+  Error                  52   3.44281   0.06621                    
+  Corrected Total        53   3.56844                              
+
+      Root MSE             0.25731    R-Square            0.0352
+      Dependent Mean       2.41053    Adj R-Sq            0.0167
+      Coeff Var           10.67436
+
+                                                                      Parameter Estimates                                                                       
+
+                                                                                                                                           95% Confidence Limits
+Variable   Label               DF  Estimate  Standard Error   t Value  Pr > |t|  Squared Semi-partial Corr Type II  Standardized Estimate       Lower      Upper
+---------  ------------  --------  --------  --------------  --------  --------  ---------------------------------  ---------------------  ----------  ---------
+Intercept  Intercept            1   1.81312         0.43512      4.17    0.0001                                  .                      0     0.93999    2.68625
+AGE        age in years         1   0.00753         0.00547      1.38    0.1743                            0.03520                0.18763    -0.00344    0.01850
+
+
+           < Q6: MMSE (dependent) with AGE (independent) >           2
+                                 09:28 Sunday, November 29, 2026
+
+                          The REG Procedure
+                            Model: MODEL1                             
+Dependent Variable: MMSE Mini-Mental State Examination (a measure of cognitive function with range 0-30)
+
+                Number of Observations Read        54
+                Number of Observations Used        54
+
+                         Analysis of Variance                       
+
+                              Sum of      Mean
+  Source                 DF    Squares    Square   F Value    Pr > F
+  ---------------  --------  ---------  --------  --------  --------
+  Model                   1   16.88422  16.88422      3.65    0.0615
+  Error                  52  240.44911   4.62402                    
+  Corrected Total        53  257.33333                              
+
+      Root MSE             2.15035    R-Square            0.0656
+      Dependent Mean      24.44444    Adj R-Sq            0.0476
+      Coeff Var            8.79690
+
+                                                                      Parameter Estimates                                                                       
+
+                                                                                                                                           95% Confidence Limits
+Variable   Label               DF  Estimate  Standard Error   t Value  Pr > |t|  Squared Semi-partial Corr Type II  Standardized Estimate       Lower      Upper
+---------  ------------  --------  --------  --------------  --------  --------  ---------------------------------  ---------------------  ----------  ---------
+Intercept  Intercept            1  31.37043         3.63632      8.63    <.0001                                  .                      0    24.07363   38.66724
+AGE        age in years         1  -0.08728         0.04568     -1.91    0.0615                            0.06561               -0.25615    -0.17894    0.00437
+

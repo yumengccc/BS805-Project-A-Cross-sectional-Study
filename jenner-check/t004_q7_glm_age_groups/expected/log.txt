@@ -1,0 +1,193 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* small mock stand-in for the three study files */
+4          libname pjt805 '.';
+NOTE: Library PJT805 assigned path=..
+5          data pjt805.demog_bs805_f22;
+6           input demogid age male educg pkyrs;
+7           datalines;
+68         ;
+69         run;
+NOTE: DATA PJT805.DEMOG_BS805_F22
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set PJT805.DEMOG_BS805_F22 has 60 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+70         data pjt805.labs_bs805_f22;
+71          input labsid hcy folate vitb12 vitb6;
+72          datalines;
+133        ;
+134        run;
+NOTE: DATA PJT805.LABS_BS805_F22
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set PJT805.LABS_BS805_F22 has 60 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+135        data pjt805.neuro_bs805_f22;
+136         input neuroid mmse adin7yrs;
+137         datalines;
+198        ;
+199        run;
+NOTE: DATA PJT805.NEURO_BS805_F22
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set PJT805.NEURO_BS805_F22 has 60 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+200
+201        options ls=70 ps=55 nofmterr;
+NOTE: Option LS changed to 70.
+NOTE: Option PS changed to 55.
+202        /*import the three original dataset and rename the id column*/
+203        data dem; set pjt805.demog_bs805_f22; rename demogid=id; run;
+NOTE: DATA WORK.DEM
+
+
+NOTE: There were 60 observations read from the data set PJT805.DEMOG_BS805_F22.
+NOTE: The data set WORK.DEM has 60 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+204        data lab; set pjt805.labs_bs805_f22; rename labsid=id; run;
+NOTE: DATA WORK.LAB
+
+
+NOTE: There were 60 observations read from the data set PJT805.LABS_BS805_F22.
+NOTE: The data set WORK.LAB has 60 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+205        data neu; set pjt805.neuro_bs805_f22; rename neuroid=id; run;
+NOTE: DATA WORK.NEU
+
+
+NOTE: There were 60 observations read from the data set PJT805.NEURO_BS805_F22.
+NOTE: The data set WORK.NEU has 60 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+206
+207
+208        /*Q1: combine the three data sets into a single, temporary SAS data set*/
+209        proc sort data=dem; by id; run;
+NOTE: PROC SORT data=WORK.DEM
+
+NOTE: There were 60 observations read from the data set WORK.DEM.
+NOTE: The data set WORK.DEM has 60 observations and 5 variables.
+NOTE: PROC SORT statement used.
+210        proc sort data=lab; by id; run;
+NOTE: PROC SORT data=WORK.LAB
+
+NOTE: There were 60 observations read from the data set WORK.LAB.
+NOTE: The data set WORK.LAB has 60 observations and 5 variables.
+NOTE: PROC SORT statement used.
+211        proc sort data=neu; by id; run;
+NOTE: PROC SORT data=WORK.NEU
+
+NOTE: There were 60 observations read from the data set WORK.NEU.
+NOTE: The data set WORK.NEU has 60 observations and 3 variables.
+NOTE: PROC SORT statement used.
+212        data question1;
+213             merge dem lab neu;
+214             label ID='subject ID';
+215             label AGE='age in years';
+216             label MALE='=1 if male, =0 if female';
+217             label EDUCG='1 if education < 8 years, =2 if education >=8 years but no HS degree, =3 if HS degree but no college, = 4 if at least some college';
+218             label PKYRS='pack years of cigarette smoking';
+219             label HCY='plasma homocysteine level (μmol/L)';
+220             label FOLATE='plasma folate (nmol/mL)';
+221             label VITB12='plasma vitamin B12 (pmol/L)';
+222             label VITB6='plasma vitamin B6 (nmol/L)';
+223             label MMSE='Mini-Mental State Examination (a measure of cognitive function with range 0-30)';
+224             label ADIN7YRS='=0 if no AD in 7 years of follow-up, =1 if AD in 7 years of follow-up';
+225        run;
+NOTE: DATA WORK.QUESTION1
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: There were 60 observations read from the data set WORK.DEM.
+NOTE: There were 60 observations read from the data set WORK.LAB.
+NOTE: There were 60 observations read from the data set WORK.NEU.
+NOTE: The data set WORK.QUESTION1 has 60 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+226
+227
+228        /*Q2: create a permanent SAS data set that includes new variables*/
+229        data pjt805.question2;
+230             retain ID MALE	EDUCG AGE PKYRS FOLATE VITB6 VITB12 HCY MMSE ADIN7YRS;
+231             set question1;
+232             LHCY = log(HCY);
+233             HCYGE14 = (HCY >= 14);
+234
+235             if 65<=AGE<=74 then AGEGRP=1;
+236             else if 75<=AGE<=79 then AGEGRP=2;
+237             else if 80<=AGE<=84 then AGEGRP=3;
+238             else if 85<=AGE<=89 then AGEGRP=4;
+239
+240             if 1<=EDUCG<=2 then HSDEG=0;
+241             else if 3<=EDUCG<=4 then HSDEG=1;
+242
+243             if ADIN7YRS=. then EXCLUDE=1;
+244             else EXCLUDE=0;
+245
+246             if MMSE=. then MMSEF=. ;
+247             else if EDUCG=1 then MMSEF = (MMSE <= 22);
+248             else if EDUCG=2 then MMSEF = (MMSE <= 24);
+249             else if EDUCG=3 then MMSEF = (MMSE <= 25);
+250             else if EDUCG=4 then MMSEF = (MMSE <= 26);
+251
+252             label LHCY='the natural log of HCY';
+253             label HCYGE14='1 for those whose HCY is at least 14; 0 for those whose homocysteine is less than 14';
+254             label AGEGRP='1 for age 65-74, 2 for age 75-79, 3 for age 80-84, 4 for age 85-89';
+255             label HSDEG='1 for High school degree or higher; 0 for Less than high school degree';
+256             label EXCLUDE='1 for those with missing ADIN7YRS, and 0 for those with non-missing ADIN7YRS';
+257             label MMSEF='flags subjects with cognitive deficits according to the MMSE';
+258        run;
+NOTE: DATA PJT805.QUESTION2
+
+
+NOTE: There were 60 observations read from the data set WORK.QUESTION1.
+NOTE: The data set PJT805.QUESTION2 has 60 observations and 17 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+259        /*Q4: create a new, temporary SAS data set excluding those with missing ADIN7YRS*/
+260        data question4;
+261             set pjt805.question2;
+262             if EXCLUDE=0 then output;
+263             drop EXCLUDE;
+264        run;
+NOTE: DATA WORK.QUESTION4
+
+
+NOTE: There were 60 observations read from the data set PJT805.QUESTION2.
+NOTE: The data set WORK.QUESTION4 has 54 observations and 16 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+265        /*Q7: Test the null hypothesis that mean LHCY is the same in the four age groups*/
+266        proc glm data=question4;
+267             class AGEGRP;
+268             model LHCY = AGEGRP / solution;
+269             means AGEGRP;
+270             means AGEGRP / tukey cldiff;
+271             title '< Q7: Test the null hypothesis that mean LHCY is the same in the four age groups >';
+272        run;
+NOTE: PROC GLM data=WORK.QUESTION4
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS plot written: ./ods_output/glm_boxplot.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot1.svg
+NOTE: ODS plot written: ./ods_output/glm_boxplot2.svg

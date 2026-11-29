@@ -1,0 +1,34 @@
+                 < Q8: Piecewise Linear Regression >                 1
+                                 09:28 Sunday, November 29, 2026
+
+                          The REG Procedure
+                            Model: MODEL1                             
+           Dependent Variable: LHCY the natural log of HCY            
+
+                Number of Observations Read        54
+                Number of Observations Used        54
+
+                        Analysis of Variance                       
+
+                              Sum of     Mean
+  Source                 DF   Squares    Square   F Value    Pr > F
+  ---------------  --------  --------  --------  --------  --------
+  Model                   4   0.17360   0.04340      0.63    0.6459
+  Error                  49   3.39484   0.06928                    
+  Corrected Total        53   3.56844                              
+
+      Root MSE             0.26322    R-Square            0.0486
+      Dependent Mean       2.41053    Adj R-Sq           -0.0290
+      Coeff Var           10.91939
+
+                                                               Parameter Estimates                                                                
+
+                                                                                                                             95% Confidence Limits
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|  Squared Semi-partial Corr Type II  Standardized Estimate       Lower      Upper
+---------  --------  --------  --------------  --------  --------  ---------------------------------  ---------------------  ----------  ---------
+Intercept         1  -2.76929         4.05270     -0.68    0.4976                                  .                      0   -10.91349    5.37491
+age1              1   0.00738         0.01905      0.39    0.7003                            0.00291                0.07774    -0.03091    0.04566
+age2              1   0.00210         0.02793      0.08    0.9403                         0.00010998                0.01797    -0.05402    0.05822
+age3              1   0.00356         0.02607      0.14    0.8920                         0.00036190                0.03003    -0.04883    0.05595
+age4              1   0.04897         0.05607      0.87    0.3867                            0.01481                0.15622    -0.06371    0.16165
+

@@ -1,0 +1,103 @@
+< Q7: Test the null hypothesis that mean LHCY is the same in the four age groups > 1
+                                 09:28 Sunday, November 29, 2026
+
+                          The GLM Procedure
+                       Class Level Information   
+
+                     Class       Levels  Values  
+                     --------  --------  --------
+                     AGEGRP           4  1 2 3 4 
+
+                Number of Observations Read        54
+                Number of Observations Used        54
+
+                          The GLM Procedure
+             Dependent Variable: LHCY the natural log of HCY              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3      0.12070892   0.04023631      0.58    0.6286
+Error                  50      3.44772677   0.06895454                    
+Corrected Total        53      3.56843569                                 
+
+      R-Square  Coeff Var  Root MSE  the natural log of HCY Mean
+      --------  ---------  --------  ---------------------------
+      0.033827   10.89352  0.262592                     2.410534
+
+   Source          DF   Type I SS  Mean Square   F Value    Pr > F
+   --------  --------  ----------  -----------  --------  --------
+   AGEGRP           3  0.12070892   0.04023631      0.58    0.6286
+
+   Source          DF  Type III SS  Mean Square   F Value    Pr > F
+   --------  --------  -----------  -----------  --------  --------
+   AGEGRP           3   0.12070892   0.04023631      0.58    0.6286
+
+                         Parameter Estimates                     
+
+    Parameter        Estimate  Standard Error   t Value  Pr > |t|
+    ---------  --------------  --------------  --------  --------
+    Intercept   2.485349343 B      0.07018065     35.41    <.0001
+    AGEGRP 1   -0.128666373 B      0.10330312     -1.25    0.2187
+    AGEGRP 2   -0.099894941 B      0.10872340     -0.92    0.3626
+    AGEGRP 3   -0.083172511 B      0.09357420     -0.89    0.3783
+    AGEGRP 4    0.000000000 B               .         .         .
+
+NOTE: The X'X matrix has been found to be singular, and a generalized
+      inverse was used to solve the normal equations. Terms whose
+      estimates are followed by the letter 'B' are not uniquely
+      estimable.
+
+Means for Effect: 1 for age 65-74, 2 for age 75-79, 3 for age 80-84, 4 for age 85-89
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1          2.35668   0.31426        12
+2          2.38545   0.21221        10
+
+< Q7: Test the null hypothesis that mean LHCY is the same in the four age groups > 2
+                                 09:28 Sunday, November 29, 2026
+
+                          The GLM Procedure
+
+Means for Effect: 1 for age 65-74, 2 for age 75-79, 3 for age 80-84, 4 for age 85-89
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+3          2.40218   0.23831        18
+4          2.48535   0.27604        14
+
+Means for Effect: 1 for age 65-74, 2 for age 75-79, 3 for age 80-84, 4 for age 85-89
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1          2.35668   0.31426        12
+2          2.38545   0.21221        10
+3          2.40218   0.23831        18
+4          2.48535   0.27604        14
+
+   Tukey's Studentized Range (HSD) Test for the natural log of HCY
+
+                                             
+   -----------------------------------  --------
+   Alpha                                    0.05
+   Error Degrees of Freedom                   50
+   Error Mean Square                    0.068955
+   Critical Value of Studentized Range   3.75839
+
+                                                Comparisons significant at the 0.05 level are indicated by ***.                                                
+
+1 for age 65-74, 2 for age 75-79, 3 for age 80-84, 4 for age 85-89 Comparison  Difference Between Means  Simultaneous 95% Confidence Limits                    
+-----------------------------------------------------------------------------  ------------------------  ----------------------------------  --------  --------
+4 - 3                                                                                            0.0832                             -0.1655    0.3319          
+3 - 4                                                                                           -0.0832                             -0.3319    0.1655          
+4 - 2                                                                                            0.0999                             -0.1890    0.3888          
+2 - 4                                                                                           -0.0999                             -0.3888    0.1890          
+4 - 1                                                                                            0.1287                             -0.1459    0.4032          
+1 - 4                                                                                           -0.1287                             -0.4032    0.1459          
+3 - 2                                                                                            0.0167                             -0.2585    0.2920          
+2 - 3                                                                                           -0.0167                             -0.2920    0.2585          
+3 - 1                                                                                            0.0455                             -0.2146    0.3056          
+1 - 3                                                                                           -0.0455                             -0.3056    0.2146          
+2 - 1                                                                                            0.0288                             -0.2700    0.3276          
+1 - 2                                                                                           -0.0288                             -0.3276    0.2700          
+
